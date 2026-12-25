@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KnitRuler — Support &amp; FAQ</title>
+  <style>
+    :root {
+      --canvas: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-alt: #F0EBE1;
+      --terracotta: #D95D39;
+      --terracotta-soft: rgba(217, 93, 57, 0.12);
+      --sage: #3E7B67;
+      --ink: #231F1D;
+      --muted: #6F655D;
+      --border: rgba(45, 36, 30, 0.10);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.7;
+      padding: 36px 20px 72px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .header {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    h1 { font-size: 24px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 13px; }
+    .nav {
+      display: inline-flex; gap: 12px; background: var(--surface); border: 1px solid var(--border);
+      padding: 7px 14px; border-radius: 999px; font-size: 13px;
+    }
+    .nav a { color: var(--terracotta); text-decoration: none; font-weight: 700; }
+    .cta {
+      background: var(--surface); border: 1.5px solid rgba(217,93,57,0.32);
+      border-radius: 18px; padding: 20px 22px; margin-bottom: 22px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+      box-shadow: 0 6px 20px rgba(217,93,57,0.06);
+    }
+    .btn {
+      display: inline-block; background: var(--terracotta); color: #fff; font-weight: 700;
+      padding: 10px 18px; border-radius: 12px; text-decoration: none; font-size: 14px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 24px 26px; margin-bottom: 18px;
+      box-shadow: 0 4px 16px rgba(45,36,30,0.04);
+    }
+    h2 { font-size: 18px; color: var(--terracotta); margin-bottom: 14px; }
+    .qa { margin-bottom: 18px; }
+    .qa:last-child { margin-bottom: 0; }
+    .q { font-weight: 700; color: var(--ink); font-size: 15px; margin-bottom: 4px; }
+    .a { color: #3D3632; font-size: 14.5px; }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <div>
+        <h1>KnitRuler — Help &amp; Support</h1>
+        <div class="sub">Guides, Troubleshooting &amp; Direct Contact</div>
+      </div>
+      <nav class="nav">
+        <a href="./index.html">Overview</a>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./terms.html">Terms (EULA)</a>
+      </nav>
+    </header>
+
+    <div class="cta">
+      <div>
+        <div style="font-weight:800;font-size:16px;margin-bottom:3px;">Need help or want to suggest a knitting tool?</div>
+        <div style="color:var(--muted);font-size:13.5px;">We read every crafter message and typically reply within 24 hours.</div>
+      </div>
+      <a class="btn" href="mailto:hello.blueoceanstar@gmail.com?subject=KnitRuler%20Support">Email Support</a>
+    </div>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="qa">
+        <div class="q">1. How do I import a Ravelry PDF or a printed pattern book page?</div>
+        <div class="a">Open the <strong>Projects</strong> tab and tap <strong>+ Import PDF</strong>. Choose <strong>Import PDF from Files / Ravelry</strong> to pick any downloaded PDF, or choose <strong>Import Photos of Printed Pattern Book</strong> to stitch up to 12 photos into a clean zoomable multi-page pattern. You can also share any PDF directly from Safari into KnitRuler.</div>
+      </div>
+
+      <div class="qa">
+        <div class="q">2. How do Top-Down vs. Bottom-Up ruler masks and Auto-Step work?</div>
+        <div class="a">Tap the terracotta pill at the top-right of the PDF header (e.g., <strong>Bottom-Up</strong> or <strong>Top-Down</strong>). Choose <strong>Top-Down</strong> to dim completed written instructions above the ruler, or <strong>Bottom-Up</strong> to dim completed chart rows below the ruler. Enable <strong>Auto-Step Ruler on +1 Row</strong> and adjust <strong>Row Step Distance</strong> once — every <strong>+1 ROW</strong> tap will smoothly step your highlighter in the right direction!</div>
+      </div>
+
+      <div class="qa">
+        <div class="q">3. How do I highlight my garment size on a multi-size pattern?</div>
+        <div class="a">Double-tap anywhere on the PDF page (or open Ruler Settings → <strong>Add Size Highlight / Sticky Note</strong>) to pin a size note such as <em>"Size M: Cast on 112 sts"</em>. Notes lock to normalized PDF page coordinates so they never drift when you zoom or rotate your iPad.</div>
+      </div>
+
+      <div class="qa">
+        <div class="q">4. What if I accidentally double-tap +1 ROW with my elbow or yarn ball?</div>
+        <div class="a">Tap the top-right <strong>Undo (↶)</strong> button in Studio, or open the <strong>Counters</strong> tab to inspect your timestamped <strong>Tap History</strong>. Any two taps within 2.0 seconds are highlighted with an amber <strong>Rapid tap — Accidental?</strong> badge and a 1-tap <strong>Revert Here</strong> button that restores all linked counters and your ruler position simultaneously.</div>
+      </div>
+
+      <div class="qa">
+        <div class="q">5. How do I move all my projects and PDFs to a new iPhone or iPad for free?</div>
+        <div class="a">Open the <strong>Projects</strong> tab and tap <strong>Export Backup</strong> under <em>Free Full Offline Backup (.knitruler)</em>. Save or AirDrop the <code>.knitruler</code> file to your new device, then tap <strong>Import</strong> in KnitRuler — every PDF, row counter, pinned note, and tap log transfers for $0 with zero account required.</div>
+      </div>
+
+      <div class="qa">
+        <div class="q">6. How do I restore KnitRuler Pro on another device?</div>
+        <div class="a">Sign into the same Apple ID on your iPhone or iPad, tap <strong>Go Pro</strong> in the <strong>Projects</strong> tab, and tap <strong>Restore Purchases</strong> at the bottom of the screen.</div>
+      </div>
+    </section>
+
+    <footer>© 2026 BlueOceanStar Studio · <a href="mailto:hello.blueoceanstar@gmail.com" style="color:var(--terracotta)">hello.blueoceanstar@gmail.com</a></footer>
+  </div>
+</body>
+</html>

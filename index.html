@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KnitRuler — Row Counter &amp; PDF Pattern Highlighter for iPhone &amp; iPad</title>
+  <meta name="description" content="100% offline knitting &amp; crochet PDF magnetic pattern ruler, linked multi-repeat row counter, mistake undo timeline, and exact knitting math calculators for iOS &amp; iPadOS.">
+  <style>
+    :root {
+      --canvas: #FAF7F2;
+      --surface: #FFFFFF;
+      --surface-alt: #F0EBE1;
+      --terracotta: #D95D39;
+      --terracotta-soft: rgba(217, 93, 57, 0.12);
+      --sage: #3E7B67;
+      --sage-soft: rgba(62, 123, 103, 0.13);
+      --ink: #231F1D;
+      --muted: #6F655D;
+      --border: rgba(45, 36, 30, 0.10);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: ui-rounded, "SF Pro Rounded", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      padding: 36px 20px 76px;
+    }
+    .wrap { max-width: 840px; margin: 0 auto; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding-bottom: 20px; margin-bottom: 32px; border-bottom: 1px solid var(--border);
+      flex-wrap: wrap;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+    .logo {
+      width: 44px; height: 44px; border-radius: 12px;
+      background: var(--surface); border: 1.5px solid var(--border);
+      box-shadow: 0 4px 12px rgba(45,36,30,0.06);
+      display: flex; align-items: center; justify-content: center;
+      position: relative;
+    }
+    .logo::after {
+      content: ""; width: 28px; height: 8px; border-radius: 4px;
+      background: var(--terracotta);
+    }
+    .brand-title { font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+    .brand-sub { font-size: 12.5px; color: var(--muted); }
+    .nav {
+      display: inline-flex; gap: 14px; background: var(--surface);
+      border: 1px solid var(--border); padding: 8px 16px; border-radius: 999px; font-size: 13.5px;
+    }
+    .nav a { color: var(--ink); text-decoration: none; font-weight: 600; }
+    .nav a:hover { color: var(--terracotta); }
+    .hero {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 24px; padding: 36px 32px; margin-bottom: 24px;
+      box-shadow: 0 10px 30px rgba(45,36,30,0.05);
+    }
+    .pill {
+      display: inline-block; background: var(--sage-soft); color: var(--sage);
+      font-weight: 700; font-size: 12.5px; padding: 6px 14px; border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 34px; line-height: 1.18; letter-spacing: -0.025em; margin-bottom: 12px; }
+    .lead { font-size: 16.5px; color: var(--muted); max-width: 680px; margin-bottom: 22px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; }
+    .badge {
+      background: var(--surface-alt); color: var(--ink);
+      font-size: 13px; font-weight: 700; padding: 7px 14px; border-radius: 999px;
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px; margin-bottom: 28px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 20px; padding: 22px;
+      box-shadow: 0 4px 14px rgba(45,36,30,0.04);
+    }
+    .card h2 { font-size: 17px; margin-bottom: 8px; color: var(--ink); }
+    .card p { font-size: 14px; color: var(--muted); }
+    .tag {
+      display: inline-block; font-size: 11px; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.05em; color: var(--terracotta); background: var(--terracotta-soft);
+      padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
+    }
+    footer {
+      text-align: center; color: var(--muted); font-size: 13px; margin-top: 32px;
+      padding-top: 20px; border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--terracotta); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="./index.html">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="brand-title">KnitRuler</div>
+          <div class="brand-sub">Row Counter &amp; PDF Pattern Studio</div>
+        </div>
+      </a>
+      <nav class="nav">
+        <a href="./support.html">Support &amp; FAQ</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms (EULA)</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="pill">100% Offline · Zero Login · Data Not Collected</div>
+      <h1>Keep Your Row on Every PDF Chart &amp; Cable Repeat.</h1>
+      <p class="lead">KnitRuler pairs a page-locked Magnetic Pattern Ruler (with Top-Down &amp; Bottom-Up completed-row dimming) above an ergonomic blind-tap multi-repeat row counter — built natively for iPhone &amp; iPad.</p>
+      <div class="badges">
+        <span class="badge">Magnetic PDF Highlighter</span>
+        <span class="badge">Linked Parallel Counters</span>
+        <span class="badge">Moonlight Dark PDF Mode</span>
+        <span class="badge">Zero-Drift Lock Screen Counter</span>
+        <span class="badge">Free .knitruler Phone Backup</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <span class="tag">Pattern Studio</span>
+        <h2>Magnetic Ruler &amp; Auto-Step</h2>
+        <p>Import PDFs from Files/Ravelry or stitch printed book photos. Dim finished rows Top-Down for written patterns or Bottom-Up for charts, and auto-advance 1 row on every +1 tap.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Linked Repeats</span>
+        <h2>Multi-Counter &amp; Mistake Undo</h2>
+        <p>Advance body rows, 8-row cables, and 4-row sleeve decreases together in 1 tap. Timestamped tap history flags rapid accidental double-taps (&lt;2s) for instant 1-tap revert.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Exact Math</span>
+        <h2>Tested Knitting Calculators</h2>
+        <p>Deterministic offline Even Increase/Decrease instructions (Flat or In the Round), Gauge Swatch Resizer, and Yarn Substitution Yardage Estimator.</p>
+      </article>
+      <article class="card">
+        <span class="tag">Craft in Peace</span>
+        <h2>No Account, No Ransom Backups</h2>
+        <p>2 complete active projects and full offline <code>.knitruler</code> archive export/import are free forever. Optional Pro unlock via $7.99 one-time Lifetime buyout or $2.99/yr Annual Pass.</p>
+      </article>
+    </section>
+
+    <footer>
+      © 2026 BlueOceanStar Studio · <a href="./privacy.html">Privacy</a> · <a href="./terms.html">Terms of Use</a> · <a href="./support.html">Support</a>
+    </footer>
+  </div>
+</body>
+</html>
